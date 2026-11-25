@@ -90,20 +90,20 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aidinrobotics Authentication](https://apis.io/security/aidinrobotics/aidinrobotics-authentication/)
-- [Aidinrobotics Domain Security](https://apis.io/security/aidinrobotics/aidinrobotics-domain-security/)
+- [AIDIN ROBOTICS Authentication](https://apis.io/security/aidinrobotics/aidinrobotics-authentication/)
+- [AIDIN ROBOTICS Domain Security](https://apis.io/security/aidinrobotics/aidinrobotics-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aidinrobotics Plans Pricing](https://apis.io/plans/aidinrobotics/aidinrobotics-plans-pricing/)
+- [AIDIN ROBOTICS Plans Pricing](https://apis.io/plans/aidinrobotics/aidinrobotics-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aidinrobotics Rate Limits](https://apis.io/rate-limits/aidinrobotics/aidinrobotics-rate-limits/)
+- [AIDIN ROBOTICS Rate Limits](https://apis.io/rate-limits/aidinrobotics/aidinrobotics-rate-limits/)
 
 ## Where to find this API
 
@@ -121,18 +121,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.4** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 28.6** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.8 |
+| Discoverability | 76.7 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 18.4 |
+| Access clarity | 23.4 |
 
-**Agent readiness 10.1** — agent-aware
+**Agent readiness 9.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,8 +157,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aidinrobotics/](https://apis.io/providers/aidinrobotics/).
 
